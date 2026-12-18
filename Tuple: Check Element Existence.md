@@ -15,7 +15,9 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 x = ('a', 'n', 'c', 5, 8, 10)
 
 print("Tuple:", x)
+
 print("'n' in tuple:", 'n' in x)
+
 print("8 in tuple:", 8 in x)
 
 ## Output
